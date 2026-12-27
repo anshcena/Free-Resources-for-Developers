@@ -1,219 +1,269 @@
-Content Credit : [Marko ⚡ Denic](https://twitter.com/denicmarko) | [AnkurGreen :heart: JavaScript](https://twitter.com/TheAnkurTyagi)
+# Free Resources & Tools for Web Developers
 
-## Some Listing of Free Resources
+A curated collection of free and useful resources for web developers, frontend engineers, designers, and software creators.
 
-#### Kits
-- [Github Student Pack](https://education.github.com/pack)
+From UI inspiration and illustrations to hosting, development tools, animations, and productivity — everything you need to build better products.
 
-#### Static Web Hosting 
+**Content Credits:** [Marko Denic](https://twitter.com/denicmarko) · [Ankur Tyagi](https://twitter.com/TheAnkurTyagi)
+
+---
+
+## 🎓 Developer Benefits & Free Kits
+
+- [GitHub Student Developer Pack](https://education.github.com/pack)
+
+## ☁️ Hosting & Deployment
+
+### Frontend & Static Hosting
+- [Vercel](https://vercel.com)
 - [Netlify](https://netlify.com)
-- [Firebase](http://firebase.google.com)
-- [Github Pages](http://pages.github.com)
-- [Vercel](http://vercel.com)
-- [Surge.sh](http://surge.sh)
-- [Render](http://render.com)
-- [Gitlab Pages](https://docs.gitlab.com/ee/user/project/pages/)
+- [Cloudflare Pages](https://pages.cloudflare.com)
+- [GitHub Pages](https://pages.github.com)
+- [Firebase Hosting](https://firebase.google.com)
+- [Render](https://render.com)
+- [GitLab Pages](https://docs.gitlab.com/user/project/pages/)
+- [Surge](https://surge.sh)
 
-#### Backend Hosting
-- [AWS Lambda](https://aws.amazon.com/lambda/) - 1 Million hits free per month
-- [Glitch](https://glitch.com/) - 1000 hours per month
-- [Python Anywhere](https://www.pythonanywhere.com)
-- [Heroku](https://www.heroku.com/free)
+### Backend & Serverless Hosting
+- [AWS Lambda](https://aws.amazon.com/lambda/)
+- [Google Cloud Run](https://cloud.google.com/run)
+- [Render](https://render.com)
+- [Railway](https://railway.com)
+- [Fly.io](https://fly.io)
+- [PythonAnywhere](https://www.pythonanywhere.com)
+- [Heroku](https://www.heroku.com)
 
-### Top Free HTML Templates
-- http://uideck.com
-- http://creative-Tim.com
-- http://html5up.net 
-- http://freehtml5.co 
-- http://onepagelove.com
-- http://graygrids.com
-- http://inovatik.com
-- http://uicookies.com
+*Note: Free tiers, usage limits, and availability vary by provider.*
 
-https://bennettfeely.com/clippy/
+## 🎨 UI Kits & Website Templates
 
+- [UIdeck](https://uideck.com)
+- [Creative Tim](https://www.creative-tim.com)
+- [HTML5 UP](https://html5up.net)
+- [FreeHTML5](https://freehtml5.co)
+- [One Page Love](https://onepagelove.com)
+- [GrayGrids](https://graygrids.com)
+- [Inovatik](https://inovatik.com)
+- [UI Cookies](https://uicookies.com)
 
-#### UI
-- https://uimovement.com
-- http://uigarage.net
-- http://collectui.com
+## 🖥️ UI Inspiration & Design References
 
-#### Neumorphism Generator
-- [neumorphism.io](https://neumorphism.io/#76f353)
+- [Dribbble](https://dribbble.com)
+- [UI Movement](https://uimovement.com)
+- [UI Garage](https://uigarage.net)
+- [Collect UI](https://collectui.com)
+- [Page Flows](https://pageflows.com)
+- [Evernote Design](https://www.evernote.design)
 
-#### Illustrations 
-- [undraw.co](https://undraw.co)
-- [drawkit.io](https://drawkit.io)
-- [icons8.com](https://icons8.com)
-- [iradesign.io](https://iradesign.io)
-- [interfacer.xyz](https://interfacer.xyz)
-- [blush.design](https://blush.design)
-- [freepik.com](https://freepik.com)
-- [heropatterns.com](https://heropatterns.com)
-- **Open Doodles** - https://www.opendoodles.com/
-- [illustrations-figma](https://www.artify.co/illustrations-figma)
-- [vector-illustrations](https://www.artify.co/vector-illustrations)
+## 🧩 Illustrations & Graphics
 
-#### Photos
- - [http://unsplash.com](http://unsplash.com)
- - [http://pixabay.com](http://pixabay.com)
- - [http://pexels.com](http://pexels.com)
- 
-#### Icons
-- [http://fontawesome.com](http://fontawesome.com)
-- [http://flaticon.com](http://flaticon.com)
-- [http://icons8.com](http://icons8.com)
-- [http://material.io/resources/icons](http://material.io/resources/icons)
-- [http://iconmonstr.com](http://iconmonstr.com)
-- [https://www.iconfinder.com](https://www.iconfinder.com)
-- [https://www.3dicons.com/](https://www.3dicons.com/)
-- [https://www.iconshock.com/](https://www.iconshock.com/)
+- [unDraw](https://undraw.co)
+- [DrawKit](https://drawkit.com)
+- [Icons8](https://icons8.com)
+- [IRA Design](https://iradesign.io)
+- [Interfacer](https://interfacer.xyz)
+- [Blush](https://blush.design)
+- [Freepik](https://freepik.com)
+- [Hero Patterns](https://heropatterns.com)
+- [Open Doodles](https://www.opendoodles.com)
+- [Artify Illustrations](https://www.artify.co/illustrations-figma)
+- [Vector Illustrations](https://www.artify.co/vector-illustrations)
 
-#### PWA Icon Generator
+## 📸 Free Stock Photos
 
-- https://github.com/anshcena/pwa-icon-generator
+- [Unsplash](https://unsplash.com)
+- [Pexels](https://pexels.com)
+- [Pixabay](https://pixabay.com)
 
-#### Color Palettes:
-- [https://coolors.co](https://coolors.co)
-- [https://colorhunt.co](https://colorhunt.co)
-- [https://paletton.com](https://paletton.com)
-- [https://color-hex.com](https://color-hex.com)
-- [https://mycolor.space](https://mycolor.space)
+## 🔣 Icons & Icon Libraries
 
-#### UI Inspiration:
-- https://dribbble.com
-- https://www.evernote.design
-- https://pageflows.com
+- [Font Awesome](https://fontawesome.com)
+- [Flaticon](https://flaticon.com)
+- [Icons8](https://icons8.com)
+- [Material Symbols](https://fonts.google.com/icons)
+- [Iconmonstr](https://iconmonstr.com)
+- [Iconfinder](https://www.iconfinder.com)
+- [3D Icons](https://www.3dicons.com)
+- [Iconshock](https://www.iconshock.com)
+- [Lucide](https://lucide.dev)
+- [Heroicons](https://heroicons.com)
+- [Phosphor Icons](https://phosphoricons.com)
 
-#### Animation Libraries:
+## 🌈 Colors & Design Tools
 
-- CSShake
-- Animate.css
-- AnimeJS
-- GreenSock (GSAP)
-- Magic Animations
-- Hover css
-- AniJS
-- Wicked /CSS
-- Tuesday
-- Mo.js
-- Bounce.js
+### Color Palette Generators
+- [Coolors](https://coolors.co)
+- [Color Hunt](https://colorhunt.co)
+- [Paletton](https://paletton.com)
+- [Color Hex](https://color-hex.com)
+- [My Color Space](https://mycolor.space)
 
-#### Wave Generator
-- https://getwaves.io/
+### CSS & Design Generators
+- [Clippy – CSS Clip-Path Generator](https://bennettfeely.com/clippy/)
+- [Neumorphism Generator](https://neumorphism.io)
+- [Get Waves – SVG Wave Generator](https://getwaves.io)
+- [Haikei – Generative Design Tool](https://haikei.app)
 
-### Maps 
-- https://leafletjs.com/
+## 🎬 Animation Libraries
 
-#### Charts / Data Visualization:
+- [Animate.css](https://animate.style)
+- [GSAP](https://gsap.com)
+- [Anime.js](https://animejs.com)
+- [Motion](https://motion.dev)
+- [AOS – Animate On Scroll](https://michalsnik.github.io/aos/)
+- [Magic Animations](https://www.minimamente.com/project/magic/)
+- [Hover.css](https://ianlunn.github.io/Hover/)
+- [Lottie](https://airbnb.io/lottie/)
+- [Mo.js](https://mojs.github.io)
 
-- [D3.js](https://d3js.org/)
-- [Chart.js](https://www.chartjs.org/)
-- [Plotly.js](https://plotly.com/)
+## 🗺️ Maps & Geolocation
 
-#### 6 JavaScript Libraries for form validation
+- [Leaflet](https://leafletjs.com)
+- [Mapbox](https://www.mapbox.com)
+- [OpenStreetMap](https://www.openstreetmap.org)
+- [Google Maps Platform](https://mapsplatform.google.com)
 
-- Validate.js
-- Validator.js
-- Parsley.js
-- Formik (for React)
-- Vuelidate (for Vue)
-- Angular Validator (for Angular)
+## 📊 Charts & Data Visualization
 
-### 404 Pages
-- https://search.muz.li/inspiration/404-page-not-found-design-inspiration/
-- https://error404.fun/
+- [D3.js](https://d3js.org)
+- [Chart.js](https://www.chartjs.org)
+- [Plotly.js](https://plotly.com/javascript/)
+- [Apache ECharts](https://echarts.apache.org)
+- [ApexCharts](https://apexcharts.com)
+- [Recharts](https://recharts.org)
 
-#### Chrome Extensions:
+## 📝 Form Validation Libraries
 
-- Web Developer
-- CSSViewer
-- Wappalyzer
-- JSONView
-- Lorem Ipsum Generator
-- The Great Suspender
-- Talend API Tester
-- Clear Cache
-- Full Page Screen Capture
-- ColorZilla
-- WhatFont
+- [Zod](https://zod.dev)
+- [Yup](https://github.com/jquense/yup)
+- [VeeValidate](https://vee-validate.logaretm.com)
+- [Vuelidate](https://vuelidate-next.netlify.app)
+- [Formik](https://formik.org)
+- [React Hook Form](https://react-hook-form.com)
+- [Validator.js](https://github.com/validatorjs/validator.js)
 
-#### Website Optimization Tools:
+## 🚫 404 Page Inspiration
 
-- Google PageSpeed Insights
-- GTmetrix
-- WebPageTest
-- Yslow
+- [404 Error Page Inspiration](https://search.muz.li/inspiration/404-page-not-found-design-inspiration/)
+- [Error 404](https://error404.fun/)
 
-#### VS CODE EXTENSIONS USEFUL FOR DEVELOPERS
+## 🧩 Browser Extensions for Developers
+
+- [Web Developer](https://chrispederick.com/work/web-developer/)
+- [Wappalyzer](https://www.wappalyzer.com)
+- [JSON Viewer](https://chromewebstore.google.com)
+- [ColorZilla](https://www.colorzilla.com)
+- [WhatFont](https://www.whatfontis.com/WhatFont/)
+- [Lighthouse](https://developer.chrome.com/docs/lighthouse/)
+- [Talend API Tester](https://chromewebstore.google.com)
+- [Full Page Screen Capture](https://chromewebstore.google.com)
+
+## ⚡ Website Performance & Optimization
+
+- [Google PageSpeed Insights](https://pagespeed.web.dev)
+- [GTmetrix](https://gtmetrix.com)
+- [WebPageTest](https://www.webpagetest.org)
+- [Google Lighthouse](https://developer.chrome.com/docs/lighthouse/)
+- [YSlow](https://yslow.org)
+
+## 💻 VS Code Extensions
+
 - [Tailwind CSS IntelliSense](https://marketplace.visualstudio.com/items?itemName=bradlc.vscode-tailwindcss)
-- [TabNine](https://marketplace.visualstudio.com/items?itemName=TabNine.tabnine-vscode)
+- [GitHub Copilot](https://marketplace.visualstudio.com/items?itemName=GitHub.copilot)
+- [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
 - [Auto Import](https://marketplace.visualstudio.com/items?itemName=steoates.autoimport)
-- [Browser Preview](https://marketplace.visualstudio.com/items?itemName=auchenberg.vscode-browser-preview)
-- [Live SASS Compiler](https://t.co/ItHr4WXBHW?amp=1)
-- [Prettier - Code formatter](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
-- [Better Comments](https://marketplace.visualstudio.com/items?itemName=aaron-bond.better-comments)
 - [Live Server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer)
-- [Dracula Theme](https://marketplace.visualstudio.com/items?itemName=dracula-theme.theme-dracula)
-- [Bracket Pair Colorizer](https://marketplace.visualstudio.com/items?itemName=CoenraadS.bracket-pair-colorizer)
 - [Error Lens](https://marketplace.visualstudio.com/items?itemName=usernamehw.errorlens)
+- [Better Comments](https://marketplace.visualstudio.com/items?itemName=aaron-bond.better-comments)
+- [Browser Preview](https://marketplace.visualstudio.com/items?itemName=auchenberg.vscode-browser-preview)
+- [Dracula Theme](https://marketplace.visualstudio.com/items?itemName=dracula-theme.theme-dracula)
 
-## [Awesome Web Developments Tools](https://github.com/anshcena/Free-Resources-for-Developers/blob/master/Web-Development-Tools.md)
+## 🛠️ Developer Utilities
 
-## Useful websites for web developers:
-- [daily. dev](https://daily.dev/) :  *News for Busy Developers*
+- [Daily.dev](https://daily.dev) – Developer news and articles.
+- [DevDocs](https://devdocs.io) – Unified documentation browser.
+- [Shortcode.dev](https://shortcode.dev) – Developer cheatsheets.
+- [Can I Use](https://caniuse.com) – Browser compatibility references.
+- [Bundlephobia](https://bundlephobia.com) – Analyze package sizes.
+- [Regex101](https://regex101.com) – Test and debug regular expressions.
+- [JSON Formatter](https://jsonformatter.org) – Format and validate JSON.
+- [Carbon](https://carbon.now.sh) – Create beautiful code screenshots.
 
-- [devdocs. io](https://devdocs.io/) : *Free documentation browser for developers*
+## ✏️ Online Code Editors & Sandboxes
 
-- [feathericons. com](https://feathericons.com/) : *Collection of open source icons*
+- [CodePen](https://codepen.io)
+- [CodeSandbox](https://codesandbox.io)
+- [StackBlitz](https://stackblitz.com)
+- [JSFiddle](https://jsfiddle.net)
+- [JS Bin](https://jsbin.com)
+- [Replit](https://replit.com)
 
-- [shortcode. dev](https://shortcode.dev/) : *Code cheatsheets*
+## 🖊️ Code Editors
 
-## Text Editor
-- VS Code
-- Sublime Text Editor 
-- Atom
-- Notepad ++
-- Vim
+- [Visual Studio Code](https://code.visualstudio.com)
+- [Sublime Text](https://www.sublimetext.com)
+- [Zed](https://zed.dev)
+- [Vim](https://www.vim.org)
+- [Notepad++](https://notepad-plus-plus.org)
 
-## Online Editors
+## 🗄️ Databases
 
-- http://CodeOpen.io
-- Sandbox
-- JS Bin
+- [PostgreSQL](https://www.postgresql.org)
+- [MySQL](https://www.mysql.com)
+- [MongoDB](https://www.mongodb.com)
+- [Redis](https://redis.io)
+- [Supabase](https://supabase.com)
+- [Firebase Firestore](https://firebase.google.com/products/firestore)
+- [SQLite](https://sqlite.org)
 
-## Database(Popular)
-- MongoDB
-- PostgreSql
-- My Sql
-- Redis
+## 🔀 Version Control & Collaboration
 
-## Version Control
+- [Git](https://git-scm.com)
+- [GitHub](https://github.com)
+- [GitLab](https://gitlab.com)
+- [Bitbucket](https://bitbucket.org)
 
-- Git 
-- indexCode Vaults
-- GitHub 
-- GitLab
+## 🧱 Popular UI Frameworks & Component Libraries
 
-## Most Popular UI Libraries
+- [Tailwind CSS](https://tailwindcss.com)
+- [Bootstrap](https://getbootstrap.com)
+- [shadcn/ui](https://ui.shadcn.com)
+- [Material UI](https://mui.com)
+- [Ant Design](https://ant.design)
+- [Chakra UI](https://chakra-ui.com)
+- [PrimeVue](https://primevue.org)
+- [Vuetify](https://vuetifyjs.com)
+- [DaisyUI](https://daisyui.com)
 
-- Bootstrap
-- Ant Design
-- Material UI
-- Seematic UI
-- Chakra UI
+## 💼 Freelancing & Remote Work Platforms
 
-## Top 10 websites for freelancing:
+- [Upwork](https://www.upwork.com)
+- [Fiverr](https://www.fiverr.com)
+- [Freelancer](https://www.freelancer.com)
+- [Toptal](https://www.toptal.com)
+- [PeoplePerHour](https://www.peopleperhour.com)
+- [Guru](https://www.guru.com)
+- [Codementor](https://www.codementor.io)
+- [99designs](https://99designs.com)
+- [Dribbble](https://dribbble.com)
+- [Designhill](https://www.designhill.com)
 
-- Codementor
-- Upwork
-- Freelancer
-- Fiverr
-- Toptal
-- 99Designs
-- Guru
-- PeoplePerHour
-- Dribbble
-- Design Hill
+## 📱 PWA Development
 
+- [PWA Icon Generator – GitHub](https://github.com/anshcena/pwa-icon-generator)
+- [PWA Builder](https://www.pwabuilder.com)
+- [Web App Manifest Generator](https://www.simicart.com/manifest-generator.html)
 
+---
+
+## 🔗 More Developer Resources
+
+**[Awesome Web Development Tools](https://github.com/anshcena/Free-Resources-for-Developers/blob/master/Web-Development-Tools.md)**
+
+Explore more curated tools, libraries, and resources for modern web development.
+
+---
+
+*Have a useful resource to add? Contributions and suggestions are welcome.*
+
+**Maintained by:** [Ansh Varun](https://github.com/anshcena)
