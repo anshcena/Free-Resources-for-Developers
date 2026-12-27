@@ -27,7 +27,6 @@ From UI inspiration and illustrations to hosting, development tools, animations,
 ### Backend & Serverless Hosting
 - [AWS Lambda](https://aws.amazon.com/lambda/)
 - [Google Cloud Run](https://cloud.google.com/run)
-- [Render](https://render.com)
 - [Railway](https://railway.com)
 - [Fly.io](https://fly.io)
 - [PythonAnywhere](https://www.pythonanywhere.com)
@@ -92,13 +91,18 @@ From UI inspiration and illustrations to hosting, development tools, animations,
 ## 🌈 Colors & Design Tools
 
 ### Color Palette Generators
+
 - [Coolors](https://coolors.co)
 - [Color Hunt](https://colorhunt.co)
 - [Paletton](https://paletton.com)
 - [Color Hex](https://color-hex.com)
 - [My Color Space](https://mycolor.space)
+- [PDFFields Color Palette Generator](https://www.pdffields.com/color-palette-generator) – Browser-local color palette generator with WCAG contrast checks and CSS/JSON export. Free browser-local tool and Proof PDF export, with optional paid plans for multi-client batch ZIP workflows.
+
+*Disclosure: PDFFields was suggested by a contributor affiliated with the product.*
 
 ### CSS & Design Generators
+
 - [Clippy – CSS Clip-Path Generator](https://bennettfeely.com/clippy/)
 - [Neumorphism Generator](https://neumorphism.io)
 - [Get Waves – SVG Wave Generator](https://getwaves.io)
@@ -188,6 +192,7 @@ From UI inspiration and illustrations to hosting, development tools, animations,
 - [Regex101](https://regex101.com) – Test and debug regular expressions.
 - [JSON Formatter](https://jsonformatter.org) – Format and validate JSON.
 - [Carbon](https://carbon.now.sh) – Create beautiful code screenshots.
+- [IsDownNow](https://isdownnow.com/) – Free, instant website and service status checker for verifying real-time outages, HTTP status codes, and global downtime reports. No signup required.
 
 ## ✏️ Online Code Editors & Sandboxes
 
