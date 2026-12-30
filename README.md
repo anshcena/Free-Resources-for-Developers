@@ -194,6 +194,7 @@ From UI inspiration and illustrations to hosting, development tools, animations,
 - [Carbon](https://carbon.now.sh) – Create beautiful code screenshots.
 - [AllRatesToday](https://allratestoday.com/open-api/) – JSON exchange rates from central banks, usable without an API key.
 - [IsDownNow](https://isdownnow.com/) – Free, instant website and service status checker for verifying real-time outages, HTTP status codes, and global downtime reports. No signup required.
+- [Health Vietnam OpenAPI & MCP](https://healthvietnam.com/openapi.json) – Zero-auth OpenAPI 3.1 REST endpoints and Streamable HTTP Remote MCP server (`https://healthvietnam.com/mcp`, 12 read-only tools) covering 60 clinical calculators and Vietnam healthcare directories (educational reference only, Zero-PHI).
 
 ## ✏️ Online Code Editors & Sandboxes
 
