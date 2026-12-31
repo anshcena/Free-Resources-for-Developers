@@ -194,6 +194,7 @@ From UI inspiration and illustrations to hosting, development tools, animations,
 - [Carbon](https://carbon.now.sh) – Create beautiful code screenshots.
 - [AllRatesToday](https://allratestoday.com/open-api/) – JSON exchange rates from central banks, usable without an API key.
 - [IsDownNow](https://isdownnow.com/) – Free, instant website and service status checker for verifying real-time outages, HTTP status codes, and global downtime reports. No signup required.
+- [Base64Image.org](https://base64image.org/) – Convert images to Base64/data URI and back in the browser, with HTML/CSS output; nothing is uploaded.
 
 ## ✏️ Online Code Editors & Sandboxes
 
