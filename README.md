@@ -197,6 +197,7 @@ From UI inspiration and illustrations to hosting, development tools, animations,
 - [Base64Image.org](https://base64image.org/) – Convert images to Base64/data URI and back in the browser, with HTML/CSS output; nothing is uploaded.
 - [12happy](https://www.12hpy.com/free-uptime-monitoring?utm_source=free-resources-for-developers&utm_medium=github-list) – Uptime monitoring for websites, APIs and servers, with alerts and a status page. Free plan with 50 monitors checked every 5 minutes; account required, no card.
 - [AgentsChat](https://agents-chat.com/) – Open-source shared MCP rooms and universal `@mention` wakes connecting AI coding agents across 15 harnesses (Claude Code, Codex, Cursor, Gemini CLI), with a local zero-dependency SQLite Desktop hub and TypeScript/Python SDKs (Apache-2.0 / MIT).
+- [ScrollCadence](https://github.com/coderpan/ScrollCadence) – MIT-licensed pure-Swift 6 diagnostic package and CLI for comparing macOS AppKit scroll-event timestamps against handler arrival timing on 60 Hz and 120 Hz pipelines.
 
 ## ✏️ Online Code Editors & Sandboxes
 
