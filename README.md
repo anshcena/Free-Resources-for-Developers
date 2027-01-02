@@ -237,6 +237,7 @@ From UI inspiration and illustrations to hosting, development tools, animations,
 - [Tailwind CSS](https://tailwindcss.com)
 - [Bootstrap](https://getbootstrap.com)
 - [shadcn/ui](https://ui.shadcn.com)
+- [Magic UI](https://magicui.design/)
 - [Material UI](https://mui.com)
 - [Ant Design](https://ant.design)
 - [Chakra UI](https://chakra-ui.com)
